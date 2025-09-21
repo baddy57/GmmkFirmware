@@ -16,13 +16,13 @@ add in `encoder_map` (1 for each layer)
     [1] = { ENCODER_CCW_CW(KC_VOLD, KC_VOLU) }
 ```
 
-`mv keymap.c gmmk/pro/rev1/iso/keymaps/prova/keymap.c`
+`mv keymap.c gmmk/pro/rev1/iso/keymaps/sboldrini/keymap.c`
 
-check that prova is listed with
+check that sboldrini is listed with
 `qmk list-keymaps -kb gmmk/pro/rev1/iso`
 
 compile the firmware bin
-`qmk compile -km prova -kb gmmk/pro/rev1/iso`
+`qmk compile -km sboldrini -kb gmmk/pro/rev1/iso`
 
 qmk toolbox
 esc + connect usb
