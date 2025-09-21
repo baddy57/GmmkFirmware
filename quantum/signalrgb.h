@@ -19,7 +19,7 @@ enum signalrgb_responses //These are a bit clunky right now. Could use improveme
     PROTOCOL_VERSION_BYTE_3 = 4,
     DEVICE_UNIQUE_IDENTIFIER_BYTE_1 = 0,
     DEVICE_UNIQUE_IDENTIFIER_BYTE_2 = 0,
-    DEVICE_UNIQUE_IDENTIFIER_BYTE_3 = 0,
+    DEVICE_UNIQUE_IDENTIFIER_BYTE_3 = 6,
     FIRMWARE_TYPE_BYTE = 1, 
     DEVICE_ERROR_LEDS = 255, //Error code to show that there are more leds than a packet will allow.
 };
